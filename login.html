@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin RW 015</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data/dummy-data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-base="" data-page="login">
+  <main class="auth-shell">
+    <section class="auth-card card">
+      <div class="brand brand-vertical">
+        <img class="brand-logo brand-logo-large" data-logo-key="rw" alt="Logo RW 015">
+        <div>
+          <p class="brand-kicker">DASHBOARD ADMIN</p>
+          <h1 class="app-title">ADMINISTRASI RW 015</h1>
+          <p class="app-subtitle">Perumahan Taman Cikarang Indah 2</p>
+        </div>
+      </div>
+      <p class="muted">
+        Login dummy untuk simulasi akses pengurus. Gunakan data demo atau ubah password melalui menu pengaturan.
+      </p>
+      <form id="loginForm" class="form-grid">
+        <label>
+          <span>Username</span>
+          <input type="text" name="username" placeholder="admin" required>
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" placeholder="rw015" required>
+        </label>
+        <button type="submit" class="button button-primary">Masuk ke Dashboard</button>
+      </form>
+      <p id="loginMessage" class="form-message"></p>
+      <div class="login-hint">
+        <strong>Akun default:</strong> <code>admin / rw015</code>
+      </div>
+      <a class="button button-outline" href="index.html">Kembali ke Landing Page</a>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard RW 015</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../data/dummy-data.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <script src="../js/dashboard.js" defer></script>
+</head>
+<body data-base="../" data-page="dashboard" data-requires-auth="true">
+  <div class="app-shell">
+    <aside id="sidebarMenu" class="sidebar"></aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Selamat Datang, Admin RW</p>
+          <h1 class="page-title">Dashboard Utama RW 015</h1>
+          <p class="page-subtitle">Ringkasan administrasi, agenda, dan pemantauan RT 001–RT 007.</p>
+        </div>
+        <div class="topbar-actions">
+          <img class="brand-logo" data-logo-key="rw" alt="Logo RW 015">
+          <button class="button button-outline logout-button" type="button">Logout</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="dashboardStats" class="grid grid-4"></section>
+
+        <section class="two-column">
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Statistik RT 001–007</span>
+                <h2>Grafik data warga per RT</h2>
+              </div>
+            </div>
+            <div id="residentChart" class="chart-bars"></div>
+          </article>
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Akses Cepat</span>
+                <h2>Shortcut menu utama</h2>
+              </div>
+            </div>
+            <div id="quickAccess" class="grid grid-2"></div>
+          </article>
+        </section>
+
+        <section class="two-column">
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Data RT</span>
+                <h2>Tabel data per RT</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>RT</th>
+                    <th>Warga</th>
+                    <th>KK</th>
+                    <th>BPJS Aktif</th>
+                    <th>Belum Lengkap</th>
+                  </tr>
+                </thead>
+                <tbody id="rtSummaryTable"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Agenda & Informasi</span>
+                <h2>Agenda terdekat dan pengumuman</h2>
+              </div>
+            </div>
+            <div class="stack-list">
+              <div id="nearestAgenda"></div>
+              <hr>
+              <div id="announcementList"></div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

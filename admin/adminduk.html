@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adminduk RW 015</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../data/dummy-data.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <script src="../js/adminduk.js" defer></script>
+</head>
+<body data-base="../" data-page="adminduk" data-requires-auth="true">
+  <div class="app-shell">
+    <aside id="sidebarMenu" class="sidebar"></aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Adminduk RW</p>
+          <h1 class="page-title">Dashboard Adminduk</h1>
+          <p class="page-subtitle">Data dummy warga, filter RT, dan pemantauan status administrasi.</p>
+        </div>
+        <div class="topbar-actions">
+          <img class="brand-logo" data-logo-key="rw" alt="Logo RW 015">
+          <button class="button button-outline logout-button" type="button">Logout</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="admindukStats" class="grid grid-4"></section>
+
+        <section class="card">
+          <div class="section-heading compact">
+            <div>
+              <span class="eyebrow">Aksi Data Warga</span>
+              <h2>Tambah, edit, filter, dan sinkronisasi dummy</h2>
+            </div>
+          </div>
+          <div class="toolbar">
+            <button class="button button-primary" type="button" data-dummy-action="Tambah Warga">Tambah Warga</button>
+            <button class="button button-outline" type="button" data-dummy-action="Edit Data Warga">Edit Data Warga</button>
+            <button class="button button-outline" type="button" data-dummy-action="Sinkron Database RW">Sinkron Database RW</button>
+            <label>
+              <span>Filter RT</span>
+              <select id="rtFilter">
+                <option value="all">Semua RT</option>
+              </select>
+            </label>
+            <label>
+              <span>Cari Nama/NIK</span>
+              <input id="residentSearch" type="search" placeholder="Cari data dummy">
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-heading compact">
+            <div>
+              <span class="eyebrow">Tabel Adminduk</span>
+              <h2>Data RT 001 sampai RT 007</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>NIK Dummy</th>
+                  <th>Nama Warga</th>
+                  <th>RT</th>
+                  <th>No KK Dummy</th>
+                  <th>Status Rumah</th>
+                  <th>Status Warga</th>
+                  <th>BPJS</th>
+                  <th>Status Data</th>
+                </tr>
+              </thead>
+              <tbody id="residentTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

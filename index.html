@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Digital Administrasi RW 015</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data/dummy-data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-base="" data-page="public">
+  <header class="public-topbar">
+    <div class="brand">
+      <img class="brand-logo" data-logo-key="rw" alt="Logo RW 015">
+      <div>
+        <p class="brand-kicker">PORTAL DIGITAL</p>
+        <h1 class="app-title">ADMINISTRASI RW 015</h1>
+        <p class="app-subtitle">Perumahan Taman Cikarang Indah 2</p>
+      </div>
+    </div>
+    <a class="button button-primary" href="login.html">Login Admin</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Informasi Publik RW 015</span>
+        <h2>Portal layanan warga yang rapi, profesional, dan siap dipakai.</h2>
+        <p id="publicInfoText">
+          Wadah utama administrasi, informasi kegiatan, agenda warga, dokumentasi, dan komunikasi layanan RW 015.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="login.html">Masuk Dashboard</a>
+          <a class="button button-outline" href="#layanan">Lihat Layanan</a>
+        </div>
+      </div>
+      <div class="hero-visual card">
+        <img src="assets/images/hero-rw.svg" alt="Ilustrasi portal RW">
+      </div>
+    </section>
+
+    <section class="public-stats grid grid-4">
+      <article class="card stat-card">
+        <span class="stat-label">Total Warga</span>
+        <strong class="stat-value">1.250</strong>
+        <small>Data dummy RT 001–RT 007</small>
+      </article>
+      <article class="card stat-card">
+        <span class="stat-label">Total KK</span>
+        <strong class="stat-value">255</strong>
+        <small>Simulasi administrasi keluarga</small>
+      </article>
+      <article class="card stat-card">
+        <span class="stat-label">BPJS Aktif</span>
+        <strong class="stat-value">1.132</strong>
+        <small>Monitoring kepesertaan warga</small>
+      </article>
+      <article class="card stat-card">
+        <span class="stat-label">Data Belum Lengkap</span>
+        <strong class="stat-value">118</strong>
+        <small>Perlu tindak lanjut adminduk</small>
+      </article>
+    </section>
+
+    <section id="layanan" class="section-block">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Layanan Warga</span>
+          <h2>Profil RW 015 & layanan utama</h2>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Administrasi RW</h3>
+          <p>Informasi layanan administrasi, data wilayah, dan kebutuhan operasional pengurus RW.</p>
+        </article>
+        <article class="card">
+          <h3>Adminduk & Surat</h3>
+          <p>Pengelolaan data dummy warga, surat pengantar, serta arsip layanan administrasi.</p>
+        </article>
+        <article class="card">
+          <h3>Agenda & Dokumentasi</h3>
+          <p>Kegiatan gotong royong, rapat warga, dokumentasi acara, dan informasi publik lainnya.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block two-column">
+      <article class="card">
+        <div class="section-heading compact">
+          <div>
+            <span class="eyebrow">Pengumuman RW</span>
+            <h2>Info terbaru</h2>
+          </div>
+        </div>
+        <div id="publicAnnouncements" class="stack-list"></div>
+      </article>
+      <article class="card">
+        <div class="section-heading compact">
+          <div>
+            <span class="eyebrow">Agenda Kegiatan</span>
+            <h2>Agenda terdekat</h2>
+          </div>
+        </div>
+        <div id="publicAgenda" class="stack-list"></div>
+      </article>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Kontak Pengurus</span>
+          <h2>Hubungi pengurus RW 015</h2>
+        </div>
+      </div>
+      <div id="publicContacts" class="grid grid-4"></div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan RW 015</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../data/dummy-data.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body data-base="../" data-page="pengaturan" data-requires-auth="true">
+  <div class="app-shell">
+    <aside id="sidebarMenu" class="sidebar"></aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Pengaturan</p>
+          <h1 class="page-title">Pengaturan Aplikasi RW</h1>
+          <p class="page-subtitle">Upload logo, ubah judul aplikasi, informasi publik, dan password dummy.</p>
+        </div>
+        <div class="topbar-actions">
+          <img class="brand-logo" data-logo-key="rw" alt="Logo RW 015">
+          <button class="button button-outline logout-button" type="button">Logout</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="card">
+          <div class="section-heading compact">
+            <div>
+              <span class="eyebrow">Upload Logo</span>
+              <h2>Logo RW dan RT 001–RT 007</h2>
+            </div>
+          </div>
+          <div id="logoManager" class="logo-grid"></div>
+          <div class="toolbar">
+            <button id="resetAllLogos" class="button button-outline" type="button">Reset Logo</button>
+          </div>
+        </section>
+
+        <section class="two-column">
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Identitas Aplikasi</span>
+                <h2>Ganti judul aplikasi & informasi publik</h2>
+              </div>
+            </div>
+            <form id="settingsForm" class="form-grid">
+              <label>
+                <span>Judul Aplikasi</span>
+                <input id="appTitleInput" type="text" required>
+              </label>
+              <label>
+                <span>Subjudul Aplikasi</span>
+                <input id="appSubtitleInput" type="text" required>
+              </label>
+              <label class="full-width">
+                <span>Informasi Publik</span>
+                <textarea id="publicInfoInput" rows="4"></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Simpan Pengaturan</button>
+            </form>
+          </article>
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Keamanan Dummy</span>
+                <h2>Ganti password admin</h2>
+              </div>
+            </div>
+            <form id="passwordForm" class="form-grid">
+              <label>
+                <span>Password Baru</span>
+                <input id="passwordInput" type="password" placeholder="Kosongkan jika tidak diubah">
+              </label>
+              <button class="button button-primary" type="submit">Simpan Password</button>
+            </form>
+            <p id="settingsMessage" class="form-message"></p>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
