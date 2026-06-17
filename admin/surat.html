@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surat Menyurat RW 015</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../data/dummy-data.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <script src="../js/surat.js" defer></script>
+</head>
+<body data-base="../" data-page="surat" data-requires-auth="true">
+  <div class="app-shell">
+    <aside id="sidebarMenu" class="sidebar"></aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Surat Menyurat</p>
+          <h1 class="page-title">Daftar Surat RW</h1>
+          <p class="page-subtitle">Monitoring surat pengantar, status permohonan, dan arsip dummy.</p>
+        </div>
+        <div class="topbar-actions">
+          <img class="brand-logo" data-logo-key="rw" alt="Logo RW 015">
+          <button class="button button-outline logout-button" type="button">Logout</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="letterStats" class="grid grid-4"></section>
+
+        <section class="two-column">
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Daftar Surat</span>
+                <h2>Surat pengantar RT/RW dan status surat</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Nomor Surat</th>
+                    <th>Jenis Surat</th>
+                    <th>Nama Pemohon</th>
+                    <th>RT Asal</th>
+                    <th>Tanggal Pengajuan</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="letterTableBody"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card">
+            <div class="section-heading compact">
+              <div>
+                <span class="eyebrow">Detail Surat</span>
+                <h2>Preview dummy surat & kop surat</h2>
+              </div>
+            </div>
+            <div id="letterDetail" class="letter-preview empty-state">
+              Pilih tombol <strong>Lihat Detail</strong> pada tabel untuk melihat preview surat dummy.
+            </div>
+            <div class="template-list">
+              <span class="tag">Template Kop Surat</span>
+              <span class="tag">Surat Pengantar RT</span>
+              <span class="tag">Surat Pengantar RW</span>
+              <span class="tag">Arsip Surat</span>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
