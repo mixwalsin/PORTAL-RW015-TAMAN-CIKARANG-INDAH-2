@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Digital RW 015 TCI 2</title>
+  <meta name="description" content="Portal resmi RW 015 Taman Cikarang Indah 2 untuk layanan warga, informasi, kegiatan, dan administrasi RT/RW.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">RW</span>
+        <span>RW 015 TCI 2<br><small>Portal Digital Warga</small></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Buka navigasi">☰</button>
+      <nav class="nav-links" data-nav-links>
+        <a class="active" href="index.html">Beranda</a>
+        <a href="informasi.html">Informasi</a>
+        <a href="kegiatan.html">Kegiatan</a>
+        <a href="surat.html">Surat Online</a>
+        <a href="adminduk.html">Adminduk</a>
+        <a href="keuangan.html">Keuangan</a>
+        <a href="admin.html">Admin RW</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">Portal Digital RW 015</span>
+          <h1>Pelayanan warga yang <span class="highlight">cepat, transparan,</span> dan mudah diakses.</h1>
+          <p class="lead">Landing page ini menjadi pusat informasi publik, layanan administrasi, kegiatan warga, keuangan transparan, aset dan fasos, hingga persiapan event lingkungan seperti Agustusan.</p>
+          <div class="actions">
+            <a class="button" href="surat.html">Ajukan Surat</a>
+            <a class="button-secondary" href="admin.html">Masuk Area Admin</a>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <span class="badge">Ringkasan RW</span>
+          <div class="kpi-strip">
+            <div class="metric">
+              <div class="stat-value" data-summary="warga">0</div>
+              <div class="stat-label">Warga terdata</div>
+            </div>
+            <div class="metric">
+              <div class="stat-value" data-summary="rtAktif">0</div>
+              <div class="stat-label">RT aktif</div>
+            </div>
+            <div class="metric">
+              <div class="stat-value" data-summary="layananSurat">0</div>
+              <div class="stat-label">Surat diproses</div>
+            </div>
+          </div>
+          <p class="lead">Didesain responsif untuk pengurus dan warga yang mengakses lewat ponsel maupun komputer.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="badge">Modul Utama</span>
+            <h2>Layanan inti yang disiapkan</h2>
+          </div>
+          <p class="section-subtitle">Struktur awal untuk pengembangan portal warga dan dashboard pengurus.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card"><h3>Landing Page Publik</h3><p class="list-muted">Pusat informasi RW, agenda, layanan, dan kontak resmi pengurus.</p></article>
+          <article class="card"><h3>Dashboard Admin RW</h3><p class="list-muted">Akses cepat ke data RT, statistik layanan, dan kontrol informasi publik.</p></article>
+          <article class="card"><h3>Modul Adminduk</h3><p class="list-muted">Pendataan domisili, KK, surat pengantar, dan status administrasi warga.</p></article>
+          <article class="card"><h3>Data RT 001 - RT 007</h3><p class="list-muted">Setiap RT memiliki halaman khusus untuk profil, fokus, dan data warga.</p></article>
+          <article class="card"><h3>Surat Pengantar Online</h3><p class="list-muted">Alur layanan surat pengantar yang lebih cepat, tertib, dan terdokumentasi.</p></article>
+          <article class="card"><h3>Kegiatan dan Event</h3><p class="list-muted">Publikasi kegiatan warga, kerja bakti, pengajian, dan event Agustusan.</p></article>
+          <article class="card"><h3>Keuangan Transparan</h3><p class="list-muted">Ringkasan iuran, dana sosial, dan pemanfaatan anggaran RW.</p></article>
+          <article class="card"><h3>Aset dan Fasos</h3><p class="list-muted">Inventaris fasilitas sosial dan aset lingkungan yang terpantau.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-grid">
+        <div class="panel">
+          <div class="section-heading">
+            <div>
+              <span class="badge">Informasi Warga</span>
+              <h2>Pengumuman terbaru</h2>
+            </div>
+          </div>
+          <div class="card-grid" id="announcement-list"></div>
+        </div>
+        <div class="panel">
+          <div class="section-heading">
+            <div>
+              <span class="badge">Data RT</span>
+              <h2>Cakupan RT 001 - RT 007</h2>
+            </div>
+          </div>
+          <div class="rt-grid" id="rt-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-card">
+        <h3>Portal RW 015 Taman Cikarang Indah 2</h3>
+        <p class="footer-note">Fondasi website resmi warga untuk pelayanan publik, koordinasi lingkungan, dan transparansi pengurus.</p>
+      </div>
+      <div class="panel">
+        <h3>Akses Cepat</h3>
+        <div class="tag-list">
+          <a class="tag" href="adminduk.html">Adminduk</a>
+          <a class="tag" href="surat.html">Surat Online</a>
+          <a class="tag" href="kegiatan.html">Kegiatan</a>
+          <a class="tag" href="keuangan.html">Keuangan</a>
+        </div>
+        <p class="footer-note">© <span data-current-year></span> RW 015 TCI 2</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/dummy-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
